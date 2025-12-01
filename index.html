@@ -2,103 +2,100 @@
 <html lang="en">
 
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Task Manager with Custom CSS</title>
-    <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
-        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
-        crossorigin="anonymous" referrerpolicy="no-referrer" />
-    <!-- Removed Tailwind CSS link. Using provided custom CSS below. -->
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Task-Manager</title>
 
-    <style>
+    <link rel="stylesheet" href="style.css" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Poppins:wght@500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@500&display=swap" rel="stylesheet">
 
-    </style>
 </head>
 
-<body class="min-h-screen">
-
-    <!-- Header Section -->
+<body>
     <header>
-        <h1>Task Manager</h1>
-        <button>+ Add New Task</button>
+        <div class="header-left">
+            <div>
+                <div><img src="./assets//logo.png" alt=""></div>
+                <a href="">Task Manager</a>
+            </div>
+
+            <p class="header-tagline">Remember your tasks before you forget</p>
+        </div>
+
+        <button class="btn-add">
+            <i class="fa-solid fa-plus"></i>Add Task
+        </button>
     </header>
 
-    <!-- Search & Filter Section -->
-    <div class="search-menu">
-        <div class="search-bar">
-            <!-- Search Icon SVG -->
 
-            <input type="text" placeholder="Search tasks...">
-        </div>
-        <div class="filter-menu">
-            <select>
-                <option>All</option>
-                <option>High</option>
-                <option>Medium</option>
-                <option>Low</option>
-            </select>
-            <!-- Dropdown Icon SVG REMOVED -->
-        </div>
-    </div>
 
-    <!-- Task List Container -->
-    <div id="taskList">
-
-        <!-- Medium Priority Task Item (Refactored to use custom CSS) -->
-        <div class="task-item medium">
-
-            <!-- Left Section: Checkbox -->
-            <!-- CHANGED: Removed inline padding-top to align with top -->
-            <div style="flex-shrink: 0;">
-                <input type="checkbox">
-            </div>
-        </div>
-    </div>
-    <div class="backdrop">
-
-      
-        <form>
-            <!-- Form Header -->
-            <div class="form-header">
-                <h2>Add New Task</h2>
+    <div class="overlay">
+        <form onsubmit="formSubmitHandler(event)">
+            <div style="display: flex; align-items: center; justify-content: center; gap: 10px;">
                 <i class="fa-solid fa-xmark"></i>
+                <h2>Add New Task</h2>
             </div>
 
-            <!-- Task Title -->
-            <div>
-                <label for="task-title">Task Title</label>
-                <input type="text" id="task-title" placeholder="e.g., Redesign the main landing page">
+            <div class="form-label">
+                <label>Task Title</label>
+                <input id="title" type="text" required />
             </div>
 
-            <!-- Description -->
-            <div>
-                <label for="task-desc">Description</label>
-                <textarea id="task-desc" placeholder="Add a more detailed description"></textarea>
+            <div class="form-label">
+                <label>Description</label>
+                <textarea id="description" rows="5" required></textarea>
             </div>
 
-            <!-- Filter Options: Due Date & Priority -->
-            <div class="filter-option">
-                <!-- Due Date -->
-                <div>
-                    <label for="task-date">Due Date</label>
-                    <input type="date" id="task-date" placeholder="dd-mm-yyyy">
+            <div class="form-date-container" style="display: flex; gap: 15px;">
+                <div class="form-label">
+                    <label>Due Date</label>
+                    <input type="date" id="dueDate" required />
                 </div>
-                <!-- Priority -->
-                <div>
-                    <label for="task-priority">Priority</label>
-                    <select id="task-priority">
-                        <option>High</option>
-                        <option>Medium</option>
-                        <option>Low</option>
+
+                <div class="form-label">
+                    <label>Priority</label>
+                    <select id="priority" required>
+                        <option value="high">High</option>
+                        <option value="medium">Medium</option>
+                        <option value="low">Low</option>
                     </select>
                 </div>
             </div>
 
-            <!-- Save Button -->
-            <button type="submit">Save</button>
+            <button class="btn-save">Add Task</button>
         </form>
+    </div>
 
-    </div> <!-- end of backdrop -->
+    <div class="container">
+        <div class="container-header">
+            <div class="search-container">
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <input type="text" placeholder="Search your task here..." id="searchBar" />
+            </div>
+
+            <select id="priorityFilter">
+                <option value="all">All</option>
+                <option value="high">High Priority</option>
+                <option value="medium">Medium Priority</option>
+                <option value="low">Low Priority</option>
+            </select>
+        </div>
+
+        <div class="todo-container" id="todoList"></div>
+    </div>
+    <footer class="footer">
+        <p>© 2025 Task-Manager — Stay Organized, Stay Ahead</p>
+        <p>Made with love by : Mohd Faiz</p>
+    </footer>
+
+
+
+
+</body>
+<script src="script.js"></script>
 
 </html>

@@ -1,320 +1,484 @@
-    /* ===== Global ===== */
-    * {
-        margin: 0;
-        padding: 0;
-        font-family: Arial, Helvetica, sans-serif;
-        background-color: white;
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", Arial, Helvetica, sans-serif;
+}
+
+/* ===== BODY ===== */
+body {
+    background: linear-gradient(135deg, rgba(19, 127, 236, 0.85), rgba(0, 0, 0, 0.3)); /* Increased background opacity slightly */
+    backdrop-filter: blur(10px);
+    height: 100vh;
+    color: #ffffff; /* Explicitly bright white */
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.8); /* Stronger text shadow */
+}
+
+/* ===== HEADER ===== */
+header {
+    background: linear-gradient(135deg, rgba(19, 127, 236, 0.85), rgba(255, 251, 251, 0.25)); /* Increased background opacity slightly */
+    backdrop-filter: blur(12px);
+    border-bottom: 2px solid rgba(11, 10, 10, 0.2);
+    padding: 0.5rem 2rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1;
+}
+
+header div img {
+    width: 30px;
+    height: 40px;
+    margin-right: 10px;
+}
+
+.header-left div {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+/* Left section (Title + Tagline) */
+.header-left {
+    display: flex;
+    flex-direction: column;
+    line-height: 1.1;
+}
+
+header a {
+    text-decoration: none;
+    font-size: 2.5rem;
+    font-weight: 900;
+    color: #ffffff;
+    text-shadow: 3px 3px 8px #077aee; /* Stronger text shadow for title */
+}
+
+/* Tagline under title */
+.header-tagline {
+
+    font-size: 20px;
+    font-weight: 300;
+    color: #ffffff;
+    opacity: 1; /* Made fully opaque */
+    font-style: italic;
+    margin-left: 52px;
+    /* aligns better under heading */
+    margin-top: 10px;
+}
+
+.btn-add {
+    padding: 0.6rem 1.2rem;
+    border: none;
+    background: rgba(19, 127, 236, 1); /* Made button background fully opaque */
+    color: #fff;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    gap: 0.8rem;
+    font-size: 1.2rem;
+    cursor: pointer;
+    transition: 0.3s ease;
+    text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.8); /* Stronger shadow */
+}
+
+.btn-add:hover {
+    background: #0f6ed4; /* Slightly darker on hover */
+    transform: scale(1.05);
+}
+
+/* ===== CONTAINER ===== */
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 3rem;
+    gap: 3rem;
+    padding: 0 1rem;
+}
+
+/* ===== SEARCH + FILTER ===== */
+.container-header {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.container-header .search-container {
+    border: 2px solid rgba(255, 255, 255, 0.6); /* Thicker/brighter border */
+    width: 100%;
+    max-width: 540px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    background: rgba(255, 255, 255, 0.3); /* Increased background opacity */
+    backdrop-filter: blur(12px);
+}
+
+.container-header .search-container input {
+    padding: 0.7rem 0.5rem;
+    border-radius: 10px;
+    border: none;
+    outline: none;
+    width: 100%;
+    font-size: 1rem;
+    background: transparent;
+    color: #fff;
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.8); /* Stronger shadow */
+}
+
+/* Changed placeholder color for better visibility */
+.container-header .search-container input::placeholder {
+    color: rgba(255, 255, 255, 0.9); /* Made placeholder much brighter */
+    opacity: 1; /* Ensure full opacity */
+}
+
+
+.container-header .fa-magnifying-glass {
+    margin-left: 0.8rem;
+    color: #fff;
+    font-size: 1.1rem;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 1); /* Stronger shadow */
+}
+
+.container-header select {
+    padding: 0.6rem 1rem;
+    border-radius: 10px;
+    border: none;
+    font-size: 1rem;
+    outline: none;
+    background: #137fec;
+    display: flex;
+    justify-content: space-around;
+    color: #fff;
+    cursor: pointer;
+    transition: 0.3s ease;
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.8); /* Stronger shadow */
+}
+
+.container-header select:hover {
+    background: #0f6ed4;
+}
+
+/* ===== TODO ITEMS ===== */
+.todo-container {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.todo {
+    width: 100%;
+    max-width: 750px;
+    background: rgba(255, 255, 255, 0.25); /* Increased background opacity for todo item */
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.4); /* Brighter border */
+    display: flex;
+    justify-content: space-between;
+    padding: 1.5rem;
+    border-radius: 15px;
+    transition: 0.3s ease;
+    color: #ffffff; /* Explicitly bright white */
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.8); /* Stronger shadow */
+}
+
+.todo:hover {
+    transform: scale(1.02);
+}
+
+/* ===== TODO CONTENT ===== */
+.todo-content {
+    display: flex;
+    align-items: start;
+    gap: 1rem;
+}
+
+.todo-content input {
+    width: 20px;
+    height: 20px;
+    accent-color: #137fec;
+}
+
+.todo-content>div {
+    display: flex;
+    flex-direction: column;
+    gap: 0.6rem;
+}
+
+.todo-content>div h2 {
+    font-size: 1.2rem;
+    color: #ffffff; /* Explicitly white */
+}
+
+.todo-content>div p {
+    color: #ffffff; /* Made description text fully white/opaque */
+    opacity: 1;
+}
+
+/* ===== DATE + PRIORITY ===== */
+.date-priority-container {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+/* Priority text spans */
+.date-priority-container span:first-child {
+    border-radius: 20px;
+    padding: 0.1rem 0.5rem;
+    font-size: 0.8rem;
+    font-weight: 700; /* Bold for better contrast */
+}
+
+/* Date text span */
+.date-priority-container span:last-child {
+    font-size: 0.8rem;
+    font-weight: 700; /* Bold for better contrast */
+    color: #ffffff;
+    opacity: 1;
+}
+
+/* ===== ICONS ===== */
+.icon-container {
+    display: flex;
+    gap: 1rem;
+}
+
+.fa-trash,
+.fa-pen {
+    cursor: pointer;
+    transition: 0.3s ease;
+    color: #fff;
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.8); /* Stronger shadow */
+}
+
+.fa-trash:hover {
+    color: #ff3333; /* Brighter red on hover */
+}
+
+.fa-pen:hover {
+    color: #0084ff; /* Brighter blue on hover */
+}
+
+/* ===== OVERLAY + FORM ===== */
+.overlay {
+    width: 100%;
+    height: 100vh;
+    background-color: rgba(19, 19, 19, 0.4); /* Slightly darker overlay */
+    backdrop-filter: blur(5px);
+    position: fixed;
+    top: 0;
+    left: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: opacity .2s ease;
+    z-index: 1;
+
+    opacity: 0;
+    pointer-events: none;
+    /* Disable clicks when hidden */
+}
+
+.overlay.active {
+    opacity: 1;
+    pointer-events: all;
+    /* Enable clicks when visible */
+}
+
+
+form {
+    width: 90%;
+    max-width: 500px;
+    background: rgba(255, 255, 255, 0.6); /* Increased form background opacity */
+    backdrop-filter: blur(15px);
+    border-radius: 15px;
+    padding: 2rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    color: #000000; /* Made default form text black for contrast */
+    border: 1px solid rgba(235, 235, 235, 1);
+    box-shadow: 4px 9px 56px #006fed80;
+    text-shadow: none;
+}
+
+/* FORM INPUT/TEXTAREA PLACEHOLDERS */
+input::placeholder,
+textarea::placeholder {
+    color: #ffffff; /* Use bright white for placeholders */
+    opacity: 0.9;
+}
+
+input[type="date"]::-webkit-calendar-picker-indicator {
+    filter: brightness(0) invert(1);
+}
+
+form .fa-xmark {
+    position: absolute;
+    top: 1rem;
+    right: 1rem;
+    cursor: pointer;
+
+    color: #fff;
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.8); /* Stronger shadow */
+}
+
+form h2 {
+    color: #ffffff;
+    text-shadow: 1px 1px 3px rgba(26, 13, 13, 1); /* Stronger shadow */
+    border-bottom: 2px solid #137fec;
+
+}
+
+form .form-label {
+    display: flex;
+    flex-direction: column;
+    gap: 0.3rem;
+    color: #ffffff; /* Label text color is now white */
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.8); /* Added shadow for labels */
+}
+
+form .form-label input,
+form .form-label textarea,
+.form-label select {
+    border: 2px solid rgba(255, 255, 255, 0.6); /* Thicker/brighter border */
+    padding: 0.6rem;
+    border-radius: 8px;
+    outline: none;
+    background: #007dfb99; /* Increased opacity of input background */
+
+    color: #fff;
+    font-size: 1rem;
+}
+
+/* ===== SELECT INSIDE FORM ===== */
+.form-label select {
+
+    color: #fff;
+
+}
+
+/* Input text color is already #fff from the general rule above */
+.form-label [placeholder] {
+    color: #ffffff;
+}
+
+form label {
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.8); /* Stronger shadow */
+    color: #ffffff; /* Label text is now white */
+
+}
+
+/* ===== SAVE BUTTON ===== */
+.btn-save {
+    padding: 0.7rem;
+    border-radius: 8px;
+    border: none;
+    background-color: #137fec; /* Made button background fully opaque */
+    color: #fff;
+    font-size: 1.1rem;
+    margin-top: 1rem;
+    cursor: pointer;
+    transition: 0.3s ease;
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.8); /* Stronger shadow */
+}
+
+.btn-save:hover {
+    background-color: #0f6ed4;
+}
+
+/* ===== FOOTER ===== */
+.footer {
+    width: 100%;
+    padding: 15px 0;
+    text-align: center;
+    position: fixed;
+    bottom: 0;
+    background: rgba(255, 255, 255, 0.15); /* Slightly less transparent */
+    backdrop-filter: blur(10px);
+    border-top: 2px solid rgba(255, 255, 255, 0.3); /* Brighter border */
+
+    font-family: "Dancing Script", cursive;
+    font-size: 18px;
+    font-style: italic;
+    color: #ffffff;
+    opacity: 1; /* Made fully opaque */
+}
+
+/* ===== PRIORITY COLORS ===== */
+.priority-high {
+    background: #ff0000; /* Fully opaque, solid red */
+    border: 2px solid #cc0000;
+    color: #ffffff;
+    padding: 2px 8px;
+    border-radius: 6px;
+    font-size: 12px;
+}
+
+.priority-medium {
+    background: #ff8c00; /* Fully opaque, solid orange */
+    border: 1px solid #cc7000;
+    color: #ffffff; /* Changed text color to white for better contrast on orange */
+    padding: 2px 8px;
+    border-radius: 6px;
+    font-size: 12px;
+}
+
+.priority-low {
+    background: #2ecc71; /* Fully opaque, solid green */
+    border: 1px solid #25a05b;
+    color: #ffffff; /* Changed text color to white for better contrast on green */
+    padding: 2px 8px;
+    border-radius: 6px;
+    font-size: 12px;
+}
+
+/* ===== RESPONSIVE DESIGN ===== */
+@media (max-width: 768px) {
+    header a {
+        font-size: 2rem;
     }
 
-    /* ===== Header ===== */
-    header {
-        display: flex;
-        justify-content: space-between;
-        padding: 2rem 1rem;
-        font-weight: 500;
-    }
-
-    h1 {
-        color: #008cfff7;
-    }
-
-    header button {
-        background-color: #009dfff8;
-        border: none;
-        color: white;
-        border-radius: 5px;
-        justify-content: center;
-        align-items: center;
-        display: flex;
-        gap: 1rem;
-        padding: 2px 10px;
-        font-weight: 500;
-        cursor: pointer;
-    }
-
-    /* ===== Search & Filter ===== */
-    .search-menu {
-        padding: 0.5rem;
-        display: flex;
-        margin: 0 auto;
-        /* Center the search menu based on its content */
-        max-width: 65rem;
-        /* Sufficient width to contain both elements based on their fixed widths */
-        margin-bottom: 2rem;
-        gap: 5rem;
-        justify-content: space-between;
-    }
-
-    .search-bar {
-        display: flex;
-        align-items: center;
-        border: 1px solid rgba(128, 128, 128, 0.644);
-        border-radius: 5px;
-        width: 40rem;
-        padding: 0.5rem 1rem;
-    }
-
-    .search-bar input {
-        border: none;
-        outline: none;
-        width: 100%;
+    .btn-add {
         font-size: 1rem;
     }
 
-    /* Filter Menu */
-    .filter-menu {
-        display: flex;
-        align-items: center;
-        /* justify-content: space-between; REMOVED */
-        /* gap: 1rem; REMOVED */
-        border: 1px solid rgba(128, 128, 128, 0.644);
-        border-radius: 5px;
-        padding: 0.5rem 1rem;
-        width: 20rem;
-    }
-
-    .filter-menu label {
-        font-size: 1rem;
-        font-weight: 500;
-    }
-
-    .filter-menu select {
-        border: none;
-        outline: none;
-        background-color: transparent;
-        font-size: 1rem;
-        font-weight: 500;
-        cursor: pointer;
-        width: 100%;
-        /* ADDED to fill the container */
-    }
-
-    .filter-menu option {
-        color: black;
-        font-size: 1rem;
-        font-weight: 500;
-    }
-
-    body {
-        background-color: #f0f2f5;
-        /* Light gray background */
-    }
-
-    /* ===== Backdrop ===== */
-    .backdrop-hidden{
-        top: 50rem;
-    }
-    .backdrop {
-        position: fixed;
-        /* Covers the whole screen */
-        top: -50rem;
-        left: 0;
-        width: 100%;
-        height: 100%;
-        background-color: rgba(0, 0, 0, 0.571);
-        /* Semi-transparent background */
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        z-index: 10;
-        /* Sits on top */
-    }
-
-    /* Form styles from your original file */
-    form {
-        border-radius: 20px;
-        color: black;
-        display: flex;
-        flex-direction: column;
-        gap: 1rem;
-        padding: 2rem;
-        width: 500px;
-        max-width: 90%;
-        /* Ensures form is responsive on smaller screens */
-        z-index: 11;
-        /* Sits on top of the backdrop */
-        position: relative;
-        /* Stays relative to the backdrop's flex centering */
-        background-color: white;
-        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
-    }
-
-    form label {
-        font-weight: 500;
-    }
-
-    form input,
-    form textarea,
-    form select {
-        background-color: #f3f4f6;
-        border: 1px solid rgb(209, 213, 219);
-        border-radius: 5px;
-        padding: 8px;
-        font-size: 1rem;
-        width: 100%;
-    }
-
-    form textarea {
-        resize: none;
-        height: 80px;
-    }
-
-    form button {
-        color: white;
-        background-color: #009dfff8;
-        border: none;
-        padding: 0.75rem;
-        border-radius: 5px;
-        cursor: pointer;
-        font-size: 1rem;
-        font-weight: 500;
-    }
-
-    /* Filter option styles from your original file */
-    .filter-option {
-        display: flex;
-        gap: 2rem;
-        margin-top: 1rem;
-    }
-
-    .filter-option div {
-        display: flex;
-        flex-direction: column;
-        gap: 0.3rem;
-        width: 100%;
-        /* Make them share space */
-    }
-
-    /* New styles for form header (Title + Close Button) */
-    .form-header {
-        display: flex;
-        justify-content: space-between;
-        align-items: center;
-        margin-bottom: 1rem;
-    }
-
-    .form-header h2 {
-        font-size: 1.5rem;
-        font-weight: 600;
-    }
-
-    .form-header .close-btn {
-        background: none;
-        border: none;
-        font-size: 1.5rem;
-        cursor: pointer;
-        color: #6b7280;
-        /* Gray color for the 'X' */
-    }
-
-
-
-    /* ===== Task List ===== */
-    #taskList {
-        display: flex;
-        flex-direction: column;
-        justify-content: center;
-        align-items: center;
-        gap: 1rem;
-        margin-bottom: 2rem;
-        width: 100%;
-        /* Allows centering */
-    }
-
-    .task-item {
-        display: flex;
-        justify-content: space-between;
-        align-items: start;
-        /* CHANGED: from 'center' to 'start' to match your screenshot */
-        border-left: 5px solid red;
-        border-radius: 1rem;
-        gap: 1rem;
+    .todo {
         padding: 1rem;
-        width: 52.5rem;
-        box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1), 0 1px 2px 0 rgba(0, 0, 0, 0.06);
-        /* Added light shadow for definition */
     }
 
-    .task-item.high {
-        border-left-color: red;
+    .todo-content>div h2 {
+        font-size: 1rem;
     }
 
-    .task-item.medium {
-        border-left-color: orange;
+    .container-header .search-container {
+        width: 100%;
     }
+}
 
-    .task-item.low {
-        border-left-color: green;
-    }
-
-    .task-item h3 {
-        font-size: 1.2rem;
-        margin-bottom: 0.3rem;
-    }
-
-    .task-item p {
-        font-size: 0.9rem;
-        margin-bottom: 0.2rem;
-        white-space: pre-wrap;
-        /* Maintain formatting for code snippets */
-    }
-
-    /* The user's CSS for task-actions was not used by the image, 
-           so the icons implementation remains simplified. */
-    .task-actions button {
-        margin-left: 0.5rem;
-        padding: 0.3rem 0.6rem;
-        font-size: 0.8rem;
-        border-radius: 5px;
-        border: none;
-        cursor: pointer;
-    }
-
-    .task-actions .complete-btn {
-        background-color: #009dfff8;
-        color: white;
-    }
-
-    .task-actions .delete-btn {
-        background-color: #ff4d4d;
-        color: white;
-    }
-
-    /* ===== Candidate Styles (Applied to middle content and priority) ===== */
-    .candidate-data {
-        display: flex;
+@media (max-width: 480px) {
+    .container-header {
         flex-direction: column;
-        gap: 0.6rem;
-        flex-grow: 1;
-        /* Allow content to take up space */
+        gap: 0.8rem;
+    }
+    .header-tagline{
+        display: none;
     }
 
-    .priority {
-        display: inline-block;
-        padding: 2px 5px;
-        border-radius: 1rem;
-        font-size: 0.8rem;
-        font-weight: 500;
+    .todo {
+        width: 95%;
     }
 
-    .low-priority {
-        background-color: rgba(17, 189, 17, 0.45);
+    .btn-add {
+        padding: 0.5rem 0.8rem;
+        font-size: 0.9rem;
     }
 
-    .medium-priority {
-        background-color: rgba(252, 181, 14, 0.799);
+    form {
+        width: 95%;
+        padding: 1.5rem;
     }
-
-    .high-priority {
-        background-color: rgba(255, 0, 0, 0.217);
-    }
-
-    .icons {
-        display: flex;
-        justify-content: space-between;
-        width: 4rem;
-    }
-
-    .date {
-        font-size: 0.8rem;
-    }
+}
