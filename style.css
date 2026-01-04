@@ -7,16 +7,16 @@
 
 /* ===== BODY ===== */
 body {
-    background: linear-gradient(135deg, rgba(19, 127, 236, 0.85), rgba(0, 0, 0, 0.3)); /* Increased background opacity slightly */
+    background: linear-gradient(135deg, rgba(19, 127, 236, 0.85), rgba(0, 0, 0, 0.3));
     backdrop-filter: blur(10px);
     height: 100vh;
-    color: #ffffff; /* Explicitly bright white */
-    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.8); /* Stronger text shadow */
+    color: #ffffff;
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.8);
 }
 
 /* ===== HEADER ===== */
 header {
-    background: linear-gradient(135deg, rgba(19, 127, 236, 0.85), rgba(255, 251, 251, 0.25)); /* Increased background opacity slightly */
+    background: linear-gradient(135deg, rgba(19, 127, 236, 0.85), rgba(255, 251, 251, 0.25));
     backdrop-filter: blur(12px);
     border-bottom: 2px solid rgba(11, 10, 10, 0.2);
     padding: 0.5rem 2rem;
@@ -51,7 +51,7 @@ header a {
     font-size: 2.5rem;
     font-weight: 900;
     color: #ffffff;
-    text-shadow: 3px 3px 8px #077aee; /* Stronger text shadow for title */
+    text-shadow: 3px 3px 8px #077aee;
 }
 
 /* Tagline under title */
@@ -60,17 +60,16 @@ header a {
     font-size: 20px;
     font-weight: 300;
     color: #ffffff;
-    opacity: 1; /* Made fully opaque */
+    opacity: 1;
     font-style: italic;
     margin-left: 52px;
-    /* aligns better under heading */
     margin-top: 10px;
 }
 
 .btn-add {
     padding: 0.6rem 1.2rem;
     border: none;
-    background: rgba(19, 127, 236, 1); /* Made button background fully opaque */
+    background: rgba(19, 127, 236, 1);
     color: #fff;
     border-radius: 10px;
     display: flex;
@@ -79,11 +78,11 @@ header a {
     font-size: 1.2rem;
     cursor: pointer;
     transition: 0.3s ease;
-    text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.8); /* Stronger shadow */
+    text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.8);
 }
 
 .btn-add:hover {
-    background: #0f6ed4; /* Slightly darker on hover */
+    background: #0f6ed4;
     transform: scale(1.05);
 }
 
@@ -107,13 +106,13 @@ header a {
 }
 
 .container-header .search-container {
-    border: 2px solid rgba(255, 255, 255, 0.6); /* Thicker/brighter border */
+    border: 2px solid rgba(255, 255, 255, 0.6);
     width: 100%;
     max-width: 540px;
     border-radius: 10px;
     display: flex;
     align-items: center;
-    background: rgba(255, 255, 255, 0.3); /* Increased background opacity */
+    background: rgba(255, 255, 255, 0.3);
     backdrop-filter: blur(12px);
 }
 
@@ -126,13 +125,12 @@ header a {
     font-size: 1rem;
     background: transparent;
     color: #fff;
-    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.8); /* Stronger shadow */
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.8);
 }
 
-/* Changed placeholder color for better visibility */
 .container-header .search-container input::placeholder {
-    color: rgba(255, 255, 255, 0.9); /* Made placeholder much brighter */
-    opacity: 1; /* Ensure full opacity */
+    color: rgba(255, 255, 255, 0.9);
+    opacity: 1;
 }
 
 
@@ -140,7 +138,7 @@ header a {
     margin-left: 0.8rem;
     color: #fff;
     font-size: 1.1rem;
-    text-shadow: 1px 1px 2px rgba(0, 0, 0, 1); /* Stronger shadow */
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 1);
 }
 
 .container-header select {
@@ -155,7 +153,7 @@ header a {
     color: #fff;
     cursor: pointer;
     transition: 0.3s ease;
-    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.8); /* Stronger shadow */
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.8);
 }
 
 .container-header select:hover {
@@ -172,16 +170,16 @@ header a {
 .todo {
     width: 100%;
     max-width: 750px;
-    background: rgba(255, 255, 255, 0.25); /* Increased background opacity for todo item */
+    background: rgba(255, 255, 255, 0.25);
     backdrop-filter: blur(12px);
-    border: 1px solid rgba(255, 255, 255, 0.4); /* Brighter border */
+    border: 1px solid rgba(255, 255, 255, 0.4);
     display: flex;
     justify-content: space-between;
     padding: 1.5rem;
     border-radius: 15px;
     transition: 0.3s ease;
-    color: #ffffff; /* Explicitly bright white */
-    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.8); /* Stronger shadow */
+    color: #ffffff;
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.8);
 }
 
 .todo:hover {
@@ -209,11 +207,11 @@ header a {
 
 .todo-content>div h2 {
     font-size: 1.2rem;
-    color: #ffffff; /* Explicitly white */
+    color: #ffffff;
 }
 
 .todo-content>div p {
-    color: #ffffff; /* Made description text fully white/opaque */
+    color: #ffffff;
     opacity: 1;
 }
 
@@ -229,13 +227,13 @@ header a {
     border-radius: 20px;
     padding: 0.1rem 0.5rem;
     font-size: 0.8rem;
-    font-weight: 700; /* Bold for better contrast */
+    font-weight: 700;
 }
 
 /* Date text span */
 .date-priority-container span:last-child {
     font-size: 0.8rem;
-    font-weight: 700; /* Bold for better contrast */
+    font-weight: 700;
     color: #ffffff;
     opacity: 1;
 }
@@ -251,22 +249,22 @@ header a {
     cursor: pointer;
     transition: 0.3s ease;
     color: #fff;
-    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.8); /* Stronger shadow */
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.8);
 }
 
 .fa-trash:hover {
-    color: #ff3333; /* Brighter red on hover */
+    color: #ff3333;
 }
 
 .fa-pen:hover {
-    color: #0084ff; /* Brighter blue on hover */
+    color: #0084ff;
 }
 
 /* ===== OVERLAY + FORM ===== */
 .overlay {
     width: 100%;
     height: 100vh;
-    background-color: rgba(19, 19, 19, 0.4); /* Slightly darker overlay */
+    background-color: rgba(19, 19, 19, 0.4);
     backdrop-filter: blur(5px);
     position: fixed;
     top: 0;
@@ -279,27 +277,25 @@ header a {
 
     opacity: 0;
     pointer-events: none;
-    /* Disable clicks when hidden */
 }
 
 .overlay.active {
     opacity: 1;
     pointer-events: all;
-    /* Enable clicks when visible */
 }
 
 
 form {
     width: 90%;
     max-width: 500px;
-    background: rgba(255, 255, 255, 0.6); /* Increased form background opacity */
+    background: rgba(255, 255, 255, 0.6);
     backdrop-filter: blur(15px);
     border-radius: 15px;
     padding: 2rem;
     display: flex;
     flex-direction: column;
     gap: 1rem;
-    color: #000000; /* Made default form text black for contrast */
+    color: #000000;
     border: 1px solid rgba(235, 235, 235, 1);
     box-shadow: 4px 9px 56px #006fed80;
     text-shadow: none;
@@ -308,7 +304,7 @@ form {
 /* FORM INPUT/TEXTAREA PLACEHOLDERS */
 input::placeholder,
 textarea::placeholder {
-    color: #ffffff; /* Use bright white for placeholders */
+    color: #ffffff;
     opacity: 0.9;
 }
 
@@ -323,12 +319,12 @@ form .fa-xmark {
     cursor: pointer;
 
     color: #fff;
-    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.8); /* Stronger shadow */
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.8);
 }
 
 form h2 {
     color: #ffffff;
-    text-shadow: 1px 1px 3px rgba(26, 13, 13, 1); /* Stronger shadow */
+    text-shadow: 1px 1px 3px rgba(26, 13, 13, 1);
     border-bottom: 2px solid #137fec;
 
 }
@@ -337,18 +333,18 @@ form .form-label {
     display: flex;
     flex-direction: column;
     gap: 0.3rem;
-    color: #ffffff; /* Label text color is now white */
-    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.8); /* Added shadow for labels */
+    color: #ffffff;
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.8);
 }
 
 form .form-label input,
 form .form-label textarea,
 .form-label select {
-    border: 2px solid rgba(255, 255, 255, 0.6); /* Thicker/brighter border */
+    border: 2px solid rgba(255, 255, 255, 0.6);
     padding: 0.6rem;
     border-radius: 8px;
     outline: none;
-    background: #007dfb99; /* Increased opacity of input background */
+    background: #007dfb99;
 
     color: #fff;
     font-size: 1rem;
@@ -361,14 +357,13 @@ form .form-label textarea,
 
 }
 
-/* Input text color is already #fff from the general rule above */
 .form-label [placeholder] {
     color: #ffffff;
 }
 
 form label {
-    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.8); /* Stronger shadow */
-    color: #ffffff; /* Label text is now white */
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.8);
+    color: #ffffff;
 
 }
 
@@ -377,13 +372,13 @@ form label {
     padding: 0.7rem;
     border-radius: 8px;
     border: none;
-    background-color: #137fec; /* Made button background fully opaque */
+    background-color: #137fec;
     color: #fff;
     font-size: 1.1rem;
     margin-top: 1rem;
     cursor: pointer;
     transition: 0.3s ease;
-    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.8); /* Stronger shadow */
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.8);
 }
 
 .btn-save:hover {
@@ -397,20 +392,20 @@ form label {
     text-align: center;
     position: fixed;
     bottom: 0;
-    background: rgba(255, 255, 255, 0.15); /* Slightly less transparent */
+    background: rgba(255, 255, 255, 0.15);
     backdrop-filter: blur(10px);
-    border-top: 2px solid rgba(255, 255, 255, 0.3); /* Brighter border */
+    border-top: 2px solid rgba(255, 255, 255, 0.3);
 
     font-family: "Dancing Script", cursive;
     font-size: 18px;
     font-style: italic;
     color: #ffffff;
-    opacity: 1; /* Made fully opaque */
+    opacity: 1;
 }
 
 /* ===== PRIORITY COLORS ===== */
 .priority-high {
-    background: #ff0000; /* Fully opaque, solid red */
+    background: #ff0000;
     border: 2px solid #cc0000;
     color: #ffffff;
     padding: 2px 8px;
@@ -419,18 +414,18 @@ form label {
 }
 
 .priority-medium {
-    background: #ff8c00; /* Fully opaque, solid orange */
+    background: #ff8c00;
     border: 1px solid #cc7000;
-    color: #ffffff; /* Changed text color to white for better contrast on orange */
+    color: #ffffff;
     padding: 2px 8px;
     border-radius: 6px;
     font-size: 12px;
 }
 
 .priority-low {
-    background: #2ecc71; /* Fully opaque, solid green */
+    background: #2ecc71;
     border: 1px solid #25a05b;
-    color: #ffffff; /* Changed text color to white for better contrast on green */
+    color: #ffffff;
     padding: 2px 8px;
     border-radius: 6px;
     font-size: 12px;
@@ -464,7 +459,8 @@ form label {
         flex-direction: column;
         gap: 0.8rem;
     }
-    .header-tagline{
+
+    .header-tagline {
         display: none;
     }
 
